@@ -1,0 +1,15 @@
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\CHttpParser.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\CHttpParser.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\Crypto.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\Crypto.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\CServer.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\CServer.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\DataBaseHelper.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\DataBaseHelper.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\Epoll.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\Epoll.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\http_parser.c;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\http_parser.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\jsoncpp\json_reader.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\json_reader.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\jsoncpp\json_value.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\json_value.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\jsoncpp\json_writer.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\json_writer.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\Logger.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\Logger.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\main.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\main.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\MysqlClient.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\MysqlClient.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\Sqlite3Client.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\Sqlite3Client.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\sqlite3\sqlite3.c;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\sqlite3.o
+D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\Thread.cpp;D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\obj\x64\Debug\Thread.o

@@ -1,0 +1,24 @@
+﻿  正在清理远程项目目录
+  正在验证源
+  正在将源远程复制到“192.168.3.128”
+  正在验证体系结构
+  正在验证体系结构
+  正在启动远程生成
+  正在编译源:
+  CHttpParser.cpp
+  Crypto.cpp
+  CServer.cpp
+  DataBaseHelper.cpp
+  Epoll.cpp
+  http_parser.c
+  json_reader.cpp
+  json_value.cpp
+  json_writer.cpp
+  Logger.cpp
+  main.cpp
+  MysqlClient.cpp
+  Sqlite3Client.cpp
+  sqlite3.c
+  Thread.cpp
+  正在链接对象
+  EPlayerServer.vcxproj -> D:\edaoyun\study_proiject\EPlayerServer\EPlayerServer\bin\x64\Debug\EPlayerServer.out
